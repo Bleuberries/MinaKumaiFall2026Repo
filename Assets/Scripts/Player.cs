@@ -8,6 +8,7 @@ public class Player : MonoBehaviour
     // Camera Rotation
     public float mouseSensitivity = 2f;
     private float verticalRotation = 0f;
+    private float horizontalRotation = 0f;
     private Transform cameraTransform;
 
     // Ground Movement
@@ -30,7 +31,7 @@ public class Player : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody>();
-        rb.freezeRotation = true;
+        
         cameraTransform = Camera.main.transform;
 
         playerHeight = GetComponent<CapsuleCollider>().height * transform.localScale.y;
@@ -123,8 +124,8 @@ public class Player : MonoBehaviour
         Vector2 mouseDelta = Mouse.current.delta.ReadValue();
 
         
-        float horizontalRotation = mouseDelta.x * mouseSensitivity * 5f * Time.deltaTime;
-        transform.Rotate(0, horizontalRotation, 0);
+        horizontalRotation += mouseDelta.x * mouseSensitivity * 5f * Time.deltaTime;
+        transform.localRotation = Quaternion.Euler(0, horizontalRotation, 0);
 
         verticalRotation -= mouseDelta.y * mouseSensitivity * 5f * Time.deltaTime;
         verticalRotation = Mathf.Clamp(verticalRotation, -90f, 90f);
