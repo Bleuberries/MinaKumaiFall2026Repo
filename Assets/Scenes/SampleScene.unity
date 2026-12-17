@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_SkyboxMaterial: {fileID: 2100000, guid: dfecaf18977294f74bbf4cc31f24fa9e, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -231,7 +231,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0c6ad8e1291d046e5845e1bd9be98941, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlantCollectible
-  plantType: plant4
+  plantType: Orchid
+  journalImage: {fileID: 2800000, guid: 7e49ff7e4c1604428a1ed6df1dff1614, type: 3}
 --- !u!54 &40992805
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -725,7 +726,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0c6ad8e1291d046e5845e1bd9be98941, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlantCollectible
-  plantType: plant2
+  plantType: Poinsettia
+  journalImage: {fileID: 2800000, guid: 2e7816a9cd23f4a53a36622e45be74db, type: 3}
 --- !u!1 &131206747 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a00a8edb8165d674d8cbee93515669fe, type: 3}
@@ -984,7 +986,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0c6ad8e1291d046e5845e1bd9be98941, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlantCollectible
-  plantType: plant5
+  plantType: Daisy
+  journalImage: {fileID: 2800000, guid: e12de613851e04dafb8d54deeb7231f8, type: 3}
 --- !u!43 &239942941
 Mesh:
   m_ObjectHideFlags: 0
@@ -22889,7 +22892,7 @@ Light:
   serializedVersion: 13
   m_Type: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 2
+  m_Intensity: 1
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -22932,7 +22935,7 @@ Light:
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 1
-  m_ColorTemperature: 5000
+  m_ColorTemperature: 10888
   m_UseColorTemperature: 1
   m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
   m_UseBoundingSphereOverride: 0
@@ -23096,7 +23099,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0c6ad8e1291d046e5845e1bd9be98941, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlantCollectible
-  plantType: plant3
+  plantType: Iris
+  journalImage: {fileID: 2800000, guid: 5e6401607e88d46269269e71053acdfc, type: 3}
 --- !u!1001 &545692982
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -23416,7 +23420,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0c6ad8e1291d046e5845e1bd9be98941, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlantCollectible
-  plantType: plant1
+  plantType: Violet
+  journalImage: {fileID: 2800000, guid: b36982a94aa7a4e7a8b1a02eb39f9d4b, type: 3}
 --- !u!54 &892533995
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -24275,6 +24280,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlantTracker
   plantsNeeded: 5
   messageDuration: 3
+  journalDuration: 2
 --- !u!4 &1762809821 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 31add76d7478147198d3896a32ca3c88, type: 3}
