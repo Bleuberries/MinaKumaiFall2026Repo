@@ -2,19 +2,17 @@ using UnityEngine;
 
 public class PlantCollectible : MonoBehaviour
 {
-    [SerializeField] private string plantType; 
+    [SerializeField] private string plantType;
+    [SerializeField] private Texture2D journalImage;
 
     private void OnTriggerEnter(Collider other)
     {
-       
-        Debug.Log("Something touched the plant! It was named: " + other.gameObject.name + " with Tag: " + other.gameObject.tag);
-
         if (other.CompareTag("Player"))
         {
             if (PlantTracker.Instance != null)
             {
-                PlantTracker.Instance.CollectPlant(plantType);
-                Destroy(gameObject); 
+                PlantTracker.Instance.CollectPlant(plantType, journalImage);
+                Destroy(gameObject);
             }
             else
             {
